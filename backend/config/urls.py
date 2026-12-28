@@ -31,6 +31,7 @@ urlpatterns = [
     path('api/accounts/login/', TokenObtainPairView.as_view(), name='token_obtain_pair'),
     path('api/accounts/token/refresh/', TokenRefreshView.as_view(), name='token_refresh'),
     path('api/resume/', include('resume.urls')),
+    path('api/jobs/', include('jobmatcher.urls')),
 ]
 
 if settings.DEBUG:
