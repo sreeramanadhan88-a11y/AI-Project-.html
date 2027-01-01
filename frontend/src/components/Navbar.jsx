@@ -39,9 +39,9 @@ function Navbar() {
 
       <div className="flex items-center gap-5">
 
-        <Search className="text-slate-500" size={20} />
+        {/* <Search className="text-slate-500" size={20} /> */}
 
-        <Bell className="text-slate-500" size={20} />
+        {/* <Bell className="text-slate-500" size={20} /> */}
 
         <div className="w-10 h-10 rounded-full bg-blue-100 text-blue-700 flex items-center justify-center font-bold">
           S

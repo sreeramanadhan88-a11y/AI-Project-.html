@@ -16,7 +16,7 @@ const menuItems = [
   { name: "Dashboard", path: "/dashboard", icon: LayoutDashboard },
   { name: "Resume Analyzer", path: "/resume-analyzer", icon: FileText },
   { name: "Job Matcher", path: "/job-matcher", icon: BriefcaseBusiness },
-  { name: "Skill Gap Analyzer", path: "/skill-gap", icon: Brain },
+  // { name: "Skill Gap Analyzer", path: "/skill-gap", icon: Brain },
   { name: "Mock Interview", path: "/mock-interview", icon: MessageSquare },
   { name: "Career Roadmap", path: "/career-roadmap", icon: Route },
 ];
@@ -58,19 +58,7 @@ function Sidebar() {
 
       </nav>
 
-      <div className="mt-auto border-t border-slate-800 pt-5 space-y-2">
-
-        <button className="w-full flex items-center gap-3 px-4 py-3 text-slate-400 hover:text-white">
-          <Settings size={19} />
-          Settings
-        </button>
-
-        <button className="w-full flex items-center gap-3 px-4 py-3 text-slate-400 hover:text-white">
-          <UserRound size={19} />
-          My Profile
-        </button>
-
-      </div>
+     
 
     </aside>
   );

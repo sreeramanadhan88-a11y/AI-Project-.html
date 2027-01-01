@@ -10,7 +10,7 @@ import Register from './pages/Register'
 import Dashboard from './pages/Dashboard'
 import ResumeAnalyzer from './pages/ResumeAnalyzer'
 import JobMatcher from './pages/JobMatcher'
-import SkillGapAnalyzer from './pages/SkillGapAnalyzer'
+// import SkillGapAnalyzer from './pages/SkillGapAnalyzer'
 import MockInterview from './pages/MockInterview'
 import CareerRoadmap from './pages/CareerRoadmap'
 
@@ -29,7 +29,7 @@ function App() {
             <Route path="/dashboard" element={<Dashboard />} />
             <Route path="/resume-analyzer" element={<ResumeAnalyzer />} />
             <Route path="/job-matcher" element={<JobMatcher />} />
-            <Route path="/skill-gap" element={<SkillGapAnalyzer />} />
+            {/* <Route path="/skill-gap" element={<SkillGapAnalyzer />} /> */}
             <Route path="/mock-interview" element={<MockInterview />} />
             <Route path="/career-roadmap" element={<CareerRoadmap />} />
           </Route>

@@ -17,5 +17,11 @@ class Resume(models.Model):
 
     extracted_text = models.TextField(blank=True)
 
+    # Store AI resume analysis
+    analysis = models.JSONField(
+        null=True,
+        blank=True
+    )
+
     def __str__(self):
         return f"{self.user.username} - Resume"

@@ -55,6 +55,7 @@ class ResumeUploadView(generics.CreateAPIView):
         )
 
 
+
 class ResumeAnalyzeView(APIView):
 
     permission_classes = [IsAuthenticated]
@@ -87,7 +88,12 @@ class ResumeAnalyzeView(APIView):
             )
 
         try:
+            # Generate AI analysis
             analysis = analyze_resume(resume.extracted_text)
+
+            # Save analysis in database
+            resume.analysis = analysis
+            resume.save(update_fields=['analysis'])
 
             return Response({
                 'analysis': analysis
